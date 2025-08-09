@@ -6,15 +6,18 @@
 }
 
 :root {
-    --primary-color: #f8f6f3;
-    --secondary-color: #e8e4df;
-    --accent-color: #d4c5b9;
-    --text-dark: #2c2c2c;
-    --text-light: #6b6b6b;
-    --text-muted: #9a9a9a;
+    --primary-color: #f0f8ff;
+    --secondary-color: #e6f3ff;
+    --accent-color: #4a90e2;
+    --coastal-blue: #2c5aa0;
+    --ocean-teal: #5fb3d4;
+    --seafoam: #a8d5e2;
+    --text-dark: #1e3a5f;
+    --text-light: #4a6b8a;
+    --text-muted: #7a9bb8;
     --white: #ffffff;
-    --shadow: rgba(0, 0, 0, 0.08);
-    --shadow-hover: rgba(0, 0, 0, 0.12);
+    --shadow: rgba(44, 90, 160, 0.12);
+    --shadow-hover: rgba(44, 90, 160, 0.18);
 }
 
 body {
@@ -65,7 +68,7 @@ p {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(248, 246, 243, 0.95);
+    background: rgba(240, 248, 255, 0.95);
     backdrop-filter: blur(10px);
     z-index: 1000;
     padding: 1rem 0;
@@ -141,7 +144,7 @@ p {
 /* Hero Section */
 .hero {
     height: 100vh;
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--seafoam) 50%, var(--ocean-teal) 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -157,8 +160,8 @@ p {
     left: 0;
     right: 0;
     bottom: 0;
-    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="0.5" fill="%23000" opacity="0.02"/><circle cx="80" cy="40" r="0.3" fill="%23000" opacity="0.02"/><circle cx="40" cy="80" r="0.4" fill="%23000" opacity="0.02"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
-    opacity: 0.3;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="waves" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M0,50 Q25,30 50,50 T100,50 V100 H0 Z" fill="%23ffffff" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23waves)"/></svg>');
+    opacity: 0.4;
 }
 
 .hero-content {
@@ -268,7 +271,7 @@ p {
     bottom: 0;
     left: 0;
     right: 0;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    background: linear-gradient(transparent, rgba(30, 58, 95, 0.8));
     color: var(--white);
     padding: 2rem;
     transform: translateY(100%);
