@@ -73,10 +73,10 @@ function closeLightbox() {
 window.addEventListener('scroll', () => {
     const header = document.querySelector('.header');
     if (window.scrollY > 100) {
-        header.style.background = 'rgba(240, 248, 255, 0.98)';
-        header.style.boxShadow = '0 2px 20px rgba(44, 90, 160, 0.15)';
+        header.style.background = 'rgba(26, 17, 24, 0.98)';
+        header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.3)';
     } else {
-        header.style.background = 'rgba(240, 248, 255, 0.95)';
+        header.style.background = 'rgba(26, 17, 24, 0.92)';
         header.style.boxShadow = 'none';
     }
 });
